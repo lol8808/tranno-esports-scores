@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Backup and transfer rules for API 31 and later.
+   The encrypted Riot key lives in the "nexus_private" preferences file: never in a
+   cloud backup, and never handed to a new phone by device transfer. The user pastes the
+   key again on a new device, which is the honest cost of not shipping it anywhere.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="nexus_private.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="nexus_private.xml" />
+    </device-transfer>
+</data-extraction-rules>

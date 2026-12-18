@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   Backup rules for devices older than API 31.
+   The encrypted Riot key lives in the "nexus_private" preferences file. The Keystore
+   key that opens it never leaves the device, so a copy would be useless anyway; it is
+   excluded here so it is not carried off in the first place.
+-->
+<full-backup-content>
+    <exclude domain="sharedpref" path="nexus_private.xml" />
+</full-backup-content>

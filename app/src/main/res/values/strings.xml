@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Attribution. The phrase is a trademark string: identical in both languages,
+         never translated. The notice is a statement to the user, so it is translated,
+         and the credits page always shows the canonical English above it. -->
+    <string name="attribution_riot_phrase">Official Riot Esports Data powered by GRID</string>
+    <string name="attribution_riot_notice">Tranno and any product on it are not endorsed or sponsored by Riot Games or GRID</string>
+    <string name="attribution_see_credits">See sources</string>
+    <string name="credits_title">Sources</string>
+    <string name="credits_body">Tranno shows data from these sources. Each one is credited here with its licence.</string>
+    <string name="credits_licence_title">About the licences</string>
+    <string name="credits_licence_body">Some text comes under CC BY-SA, and adaptations of it stay under the same licence.</string>
+    <string name="credits_notice_heading">Notice</string>
+    <string name="credits_powers_riot">VALORANT fixtures and live scores, and League live scores when a key is set</string>
+    <string name="credits_powers_liquipedia">CS2, Dota 2, Valorant and MLBB catalogue and results</string>
+    <string name="credits_powers_leaguepedia">League of Legends fixtures and results</string>
+    <string name="credits_powers_statradar">CS2 and VALORANT fixtures, live scores and results</string>
+    <string name="credits_powers_opendota">Dota 2 matches, teams and players</string>
+    <string name="credits_powers_rone">MLBB fixtures and results</string>
+    <string name="credits_data_label">Data: %1$s</string>
+    <!-- Coverage. Capability phrases are translated; game, source and competition
+         names stay Latin. Arabic joins with its own comma, not a middle dot. -->
+    <string name="cap_fixtures">fixtures</string>
+    <string name="cap_results">results</string>
+    <string name="cap_live_score">live scores</string>
+    <string name="cap_live_clock">live clock</string>
+    <string name="cap_series_maps">map results</string>
+    <string name="cap_drafts">drafts</string>
+    <string name="cap_standings">standings</string>
+    <string name="cap_brackets">brackets</string>
+    <string name="cap_rosters">rosters</string>
+    <string name="cap_stats">stats</string>
+    <string name="coverage_none">No data yet</string>
+    <string name="coverage_list_separator">", "</string>
+    <string name="coverage_conjunction">" and "</string>
+    <string name="coverage_hourly">updated hourly</string>
+    <string name="coverage_title">What you get</string>
+    <string name="coverage_body">Each game below lists what its source actually provides. Where there is nothing, we show nothing.</string>
+    <string name="coverage_gap_clock">Clock not reported for %1$s</string>
+    <string name="coverage_gap_drafts">Drafts aren\'t published for %1$s</string>
+    <string name="coverage_gap_generic">Not available for %1$s</string>
+    <string name="coverage_follow_note">You\'ll get fixtures and results for %1$s teams. Live scores aren\'t available for this game.</string>
+    <string name="coverage_no_live_for_game">No live scores for %1$s: %2$s has no live feed</string>
+    <string name="browse_title">Games</string>
+    <string name="app_name">Tranno</string>
+
+    <!-- Now -->
+    <string name="now_title">TRANNO</string>
+    <string name="section_live_now">LIVE NOW</string>
+    <string name="section_up_next">UP NEXT</string>
+    <string name="section_today">TODAY</string>
+    <string name="section_results">RESULTS</string>
+    <string name="section_standings">STANDINGS</string>
+    <string name="section_bracket">BRACKET</string>
+    <string name="section_fixtures">FIXTURES</string>
+    <string name="section_lineups">LINEUPS</string>
+    <string name="section_maps">MAPS</string>
+    <string name="section_head_to_head">HEAD TO HEAD</string>
+
+    <!-- Row and match -->
+    <string name="state_live">LIVE</string>
+    <string name="score_pair">%1$s - %2$s</string>
+    <string name="state_time_unknown">—</string>
+    <string name="time_not_reported">Start time not reported</string>
+    <string name="versus">vs</string>
+    <string name="versus_pair">%1$s vs %2$s</string>
+    <string name="badge_demo">DEMO</string>
+    <string name="watch">Watch</string>
+    <string name="first_meeting">FIRST MEETING</string>
+    <string name="no_previous_matches">No previous matches</string>
+    <string name="no_form_recorded">No form recorded</string>
+    <string name="no_results_recorded">No results recorded</string>
+    <string name="no_match_scheduled">No match scheduled</string>
+
+    <!-- Actions -->
+    <string name="action_refresh">Refresh</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_back">Back</string>
+    <string name="action_details">Details</string>
+    <string name="action_previous_day">Previous day</string>
+    <string name="action_next_day">Next day</string>
+    <string name="action_follow">Follow</string>
+    <string name="action_following">Following</string>
+    <string name="action_pick_teams">Pick teams</string>
+    <string name="action_see_all_results">See all results</string>
+    <string name="action_search">Search</string>
+    <string name="search_hint">Search teams, competitions, matches</string>
+
+    <!-- Freshness. The separator lives inside each string, never concatenated. -->
+    <string name="freshness_live">Live</string>
+    <string name="freshness_updated">Updated %1$s</string>
+    <string name="freshness_never">Not updated yet</string>
+    <string name="freshness_reconnecting">Reconnecting… next try in %1$s</string>
+    <string name="freshness_saved_from">Showing saved data from %1$s</string>
+    <string name="freshness_no_saved_data">No saved data yet</string>
+    <string name="freshness_last_good">Last good data %1$s</string>
+    <string name="freshness_bundled">Bundled snapshot, not a live feed</string>
+    <string name="freshness_stale">Updated %1$s · out of date</string>
+    <string name="age_now">just now</string>
+    <string name="age_never">never</string>
+    <string name="countdown_starting_now">Starting now</string>
+    <string name="section_other_matches">Other matches</string>
+    <string name="source_observed_teams">teams seen in matches</string>
+    <string name="times_in_zone">Times in %1$s · %2$s</string>
+    <string name="a11y_simulated_value">Simulated value: %1$s</string>
+    <string name="a11y_not_reported">Not reported</string>
+    <string name="a11y_not_applicable">Not applicable</string>
+    <string name="a11y_source_unavailable">Source unavailable</string>
+    <string name="a11y_form_win">Win</string>
+    <string name="a11y_form_loss">Loss</string>
+    <string name="a11y_form_draw">Draw</string>
+    <string name="a11y_form_unknown">Result not recorded</string>
+    <string name="notification_channel_name">Live match updates and alerts</string>
+    <string name="notification_channel_description">Score alerts, match points, stream notices and followed teams</string>
+    <string name="h2h_no_history_title">No previous matches</string>
+    <string name="h2h_no_history_body">These two have not played in the data we have.</string>
+    <string name="dash_placeholder">—</string>
+    <!-- Short durations. The unit letter is a word in each language, so it is a
+         resource, not a hardcoded suffix. -->
+    <string name="duration_seconds">%s s</string>
+    <string name="duration_minutes">%s min</string>
+    <string name="duration_hours">%s h</string>
+    <string name="duration_minutes_seconds">%1$s m %2$s s</string>
+    <string name="duration_hours_minutes">%1$s h %2$s m</string>
+    <!-- The separator between two facts on one line. A resource, so Arabic uses
+         its own comma instead of an English middle dot. -->
+    <string name="meta_separator">" · "</string>
+
+    <!-- Widget. RemoteViews cannot compute, so every line is a resource here. -->
+    <string name="widget_heading_next">Next match</string>
+    <string name="widget_heading_result">Latest result</string>
+    <string name="widget_heading_nothing">Nothing scheduled</string>
+    <string name="widget_heading_no_teams">No teams followed</string>
+    <string name="widget_heading_source_failed">Could not check</string>
+    <string name="widget_heading_app">Tranno</string>
+    <string name="widget_note_no_teams">Follow a team in My Teams and its next match appears here.</string>
+    <string name="widget_note_nothing">No upcoming or finished match for the teams you follow is in the data we have.</string>
+    <string name="widget_note_source_failed">The sources did not answer, so this is not an empty schedule.</string>
+    <string name="widget_note_loading">Loading the next match. Open the app once if this stays empty.</string>
+    <string name="widget_start_not_reported">Start time not reported</string>
+    <string name="widget_score_not_reported">Score not reported</string>
+    <string name="widget_winner_not_reported">Winner not reported</string>
+    <string name="widget_won">%1$s won</string>
+    <string name="widget_today_time">Today, %1$s</string>
+    <string name="widget_tomorrow_time">Tomorrow, %1$s</string>
+
+    <!-- Source states -->
+    <string name="source_failed">%1$s did not answer</string>
+    <string name="source_failed_sentence">We could not check, so this is not an empty day.</string>
+    <string name="source_key_rejected_sentence">A data source refused this app\'s key, so this is not an empty day. The key may have been deactivated.</string>
+    <plurals name="sources_unavailable">
+        <item quantity="one">%s source unavailable</item>
+        <item quantity="other">%s sources unavailable</item>
+    </plurals>
+    <plurals name="across_meetings">
+        <item quantity="one">across %s meeting</item>
+        <item quantity="other">across %s meetings</item>
+    </plurals>
+    <plurals name="count_live">
+        <item quantity="one">%s live</item>
+        <item quantity="other">%s live</item>
+    </plurals>
+
+    <string name="empty_no_further_today">No further matches scheduled today</string>
+    <string name="empty_next_match_in">Next match starts in %1$s</string>
+    <string name="empty_nothing_today">No matches today</string>
+    <string name="empty_nothing_today_body">Tomorrow\'s fixtures appear here as soon as a source publishes them.</string>
+    <string name="search_content_description">Search teams, competitions and matches</string>
+
+    <!-- States that happen -->
+    <string name="empty_nothing_followed">You are not following anyone yet</string>
+    <string name="empty_nothing_followed_body">Follow a team and their next match shows up here, and on Now.</string>
+    <string name="empty_nothing_live">Nothing live right now</string>
+    <string name="empty_next_start">Next: %1$s in %2$s</string>
+    <string name="empty_no_team_list">No team list from this source</string>
+    <string name="empty_showing_of_reported">Showing %1$s of %2$s reported</string>
+    <string name="empty_no_fixtures">No fixtures published yet</string>
+
+    <!-- Counted strings. Android's plurals know Arabic's six categories. -->
+    <plurals name="count_matches">
+        <item quantity="one">%s match</item>
+        <item quantity="other">%s matches</item>
+    </plurals>
+    <plurals name="count_teams">
+        <item quantity="one">%s team</item>
+        <item quantity="other">%s teams</item>
+    </plurals>
+    <plurals name="count_competitions">
+        <item quantity="one">%s competition</item>
+        <item quantity="other">%s competitions</item>
+    </plurals>
+    <plurals name="age_seconds">
+        <item quantity="one">%s second ago</item>
+        <item quantity="other">%s seconds ago</item>
+    </plurals>
+    <plurals name="age_minutes">
+        <item quantity="one">%s minute ago</item>
+        <item quantity="other">%s minutes ago</item>
+    </plurals>
+    <plurals name="age_hours">
+        <item quantity="one">%s hour ago</item>
+        <item quantity="other">%s hours ago</item>
+    </plurals>
+    <string name="settings_title">Settings</string>
+    <string name="settings_key_section">Riot Open Access</string>
+    <string name="settings_key_explanation">League of Legends fixtures and results come from Leaguepedia and need no key. A Riot Open Access key adds live scores for League of Legends and is the only source for VALORANT. Paste it here once. It is kept encrypted on this phone, it is never sent anywhere but Riot, and it is never shown again after you save it.</string>
+    <string name="settings_key_field_label">Access key</string>
+    <string name="settings_key_field_hint">Paste the key from openaccess.riotgames.com</string>
+    <string name="settings_key_save">Save key</string>
+    <string name="settings_key_saved">Key saved on this phone</string>
+    <string name="settings_key_present">A key is saved on this phone. Added %1$s.</string>
+    <string name="settings_key_absent">No key saved yet. VALORANT stays empty until you add one; League of Legends fixtures and results show without it.</string>
+    <string name="settings_key_remove">Remove key</string>
+    <string name="settings_key_where">Keys are issued at openaccess.riotgames.com</string>
+    <string name="settings_key_empty_warning">That is empty, so nothing was saved.</string>
+    <string name="settings_key_never_shown">Saved keys cannot be shown again. Saving a new one replaces it.</string>
+    <string name="now_needs_key">Riot\'s key is not set. VALORANT has nothing to show yet, and League of Legends has no live scores - its fixtures and results come from Leaguepedia and need no key.</string>
+    <string name="now_needs_key_action">Add key</string>
+    <string name="follow_title">Following</string>
+    <string name="follow_search_hint">Search teams</string>
+    <string name="follow_games_label">Game</string>
+    <string name="follow_your_teams">YOUR TEAMS</string>
+    <string name="follow_no_teams_yet">No teams followed yet. Search below and pick the teams you want to see first.</string>
+    <string name="follow_searching">Searching…</string>
+    <string name="follow_no_team_list">This app has no team list for %1$s. Teams appear here once they are in a match.</string>
+    <string name="follow_unavailable">Could not get the team list from %1$s: %2$s</string>
+    <string name="follow_observed_note">These are teams this app has seen in matches, not a full list.</string>
+    <string name="follow_stale_note">This list came from a cache, last updated %1$s.</string>
+    <string name="follow_failed_sources">Did not answer: %1$s</string>
+    <string name="follow_action_follow">Follow</string>
+    <string name="follow_action_following">Following</string>
+    <string name="follow_no_results">No team matches that search in %1$s.</string>
+    <string name="follow_warning_title">%1$s has no live scores</string>
+    <string name="follow_warning_confirm">Follow anyway</string>
+    <string name="follow_warning_cancel">Cancel</string>
+    <string name="follow_quiet_none">No upcoming match right now. Last checked %1$s.</string>
+    <string name="follow_next_match">Next match %1$s</string>
+    <string name="follow_unfollow">Unfollow</string>
+    <string name="nav_now">Now</string>
+    <string name="nav_games">Games</string>
+    <string name="nav_following">Following</string>
+    <string name="nav_settings">Settings</string>
+    <string name="freshness_live_note">Live · %1$s</string>
+    <string name="freshness_live_updated">Live · updated %1$s</string>
+    <string name="freshness_showing_saved">Showing saved data from %1$s</string>
+    <string name="freshness_reconnecting_in">Reconnecting… next try in %1$s s</string>
+    <string name="live_badge">LIVE</string>
+    <string name="action_watch">Watch</string>
+    <string name="zone_city_cairo">Cairo</string>
+    <string name="score_line">%1$s - %2$s</string>
+    <string name="freshness_needs_key">%1$s needs an access key</string>
+    <string name="first_run_line">Follow the teams you care about, and this screen fills with their matches.</string>
+    <string name="first_run_action">Pick teams</string>
+    <string name="follow_games_today">What works today</string>
+    <string name="availability_live">%1$s · live scores</string>
+    <string name="availability_no_live">%1$s · fixtures and results, no live scores</string>
+    <string name="availability_needs_key">%1$s · needs an access key</string>
+    <string name="help_title">Help</string>
+    <string name="help_intro">What this app can show you, and what it cannot.</string>
+    <string name="help_games_title">Which games work today</string>
+    <string name="help_follow_title">Following teams</string>
+    <string name="help_follow_body">Open Following, search for a team and tap Follow. Followed teams appear under Up next on Now. A followed team with no match yet says when the app last looked, so an empty slot never means a broken app.</string>
+    <string name="help_freshness_title">The line under the title</string>
+    <string name="help_freshness_body">It says how old the numbers on screen are. Live means the source updated seconds ago. An age means the data is older but still shown. A source that needs a key is named as needing one, never as having failed.</string>
+    <string name="help_monogram_title">Teams without a logo</string>
+    <string name="help_monogram_body">A team whose source publishes no logo shows its code in a small square. That is a finished state, not a placeholder: most feeds have no logo for most teams.</string>
+    <string name="help_no_live_title">Why a game has no live scores</string>
+    <string name="help_no_live_body">Only a source that reports a score while a match is running can fill the live section. This is what each game can do, taken from the same coverage the game pages use.</string>
+    <string name="help_coverage_link">See the full coverage table</string>
+    <string name="help_action">Help</string>
+    <plurals name="live_count">
+        <item quantity="one">%1$d live</item>
+        <item quantity="other">%1$d live</item>
+    </plurals>
+    <string name="nav_news">News</string>
+    <string name="news_title">News</string>
+    <string name="news_empty">No articles right now. Both news feeds are connected and neither has anything to show.</string>
+    <string name="news_latest">LATEST</string>
+    <string name="news_none_for_game">No news for this game yet</string>
+    <string name="hero_no_stream">No stream listed for this match</string>
+    <string name="news_failed">A news feed did not answer: %1$s</string>
+    <string name="news_time_not_reported">Time not reported</string>
+    <string name="news_subtitle">Mixed from every game</string>
+    <string name="news_see_all">See all</string>
+    <string name="credits_news_sources">News sources</string>
+    <string name="credits_images">IMAGES</string>
+    <string name="credits_text_only">TEXT ONLY</string>
+    <string name="credits_news_note">Headlines link out. Images are shown only where the outlet\'s terms allow it.</string>
+</resources>

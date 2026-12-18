@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Attribution -->
+    <string name="attribution_riot_phrase">Official Riot Esports Data powered by GRID</string>
+    <string name="attribution_riot_notice">ترانو والتطبيقات المرتبطة به غير معتمدة أو مدعومة من Riot Games أو GRID.</string>
+    <string name="attribution_see_credits">عرض المصادر</string>
+    <string name="credits_title">المصادر</string>
+    <string name="credits_body">يعرض ترانو بيانات من هذه المصادر، ولكل منها ترخيص مذكور هنا.</string>
+    <string name="credits_licence_title">ملاحظة عن التراخيص</string>
+    <string name="credits_licence_body">بعض النصوص تأتي بترخيص CC BY-SA، ويبقى أي تعديل عليها تحت الترخيص نفسه.</string>
+    <string name="credits_notice_heading">إشعار</string>
+    <string name="credits_powers_riot">مباريات ونتائج VALORANT المباشرة، ونتائج League المباشرة عند إضافة مفتاح</string>
+    <string name="credits_powers_liquipedia">أدلة ونتائج CS2 وDota 2 وValorant وMLBB</string>
+    <string name="credits_powers_leaguepedia">مباريات ونتائج League of Legends</string>
+    <string name="credits_powers_statradar">مباريات CS2 وVALORANT ونتائجها الحية</string>
+    <string name="credits_powers_opendota">مباريات وفرق ولاعبو Dota 2</string>
+    <string name="credits_powers_rone">مباريات ونتائج MLBB</string>
+    <string name="credits_data_label">البيانات: %1$s</string>
+    <!-- Coverage -->
+    <string name="cap_fixtures">المواعيد</string>
+    <string name="cap_results">النتائج</string>
+    <string name="cap_live_score">نتائج مباشرة</string>
+    <string name="cap_live_clock">الوقت المباشر</string>
+    <string name="cap_series_maps">نتائج الخرائط</string>
+    <string name="cap_drafts">التشكيلات</string>
+    <string name="cap_standings">الترتيب</string>
+    <string name="cap_brackets">شجرة الأدوار</string>
+    <string name="cap_rosters">القوائم</string>
+    <string name="cap_stats">إحصائيات</string>
+    <string name="coverage_none">لا بيانات بعد</string>
+    <string name="coverage_list_separator">"، "</string>
+    <string name="coverage_conjunction">"، "</string>
+    <string name="coverage_hourly">تُحدَّث كل ساعة</string>
+    <string name="coverage_title">ما ستحصل عليه</string>
+    <string name="coverage_body">لكل لعبة أدناه ما يوفره مصدرها فعلاً. وحيث لا يوجد شيء لا نعرض شيئاً.</string>
+    <string name="coverage_gap_clock">لا يُبلَّغ عن الوقت في %1$s</string>
+    <string name="coverage_gap_drafts">لا تُنشر التشكيلات في %1$s</string>
+    <string name="coverage_gap_generic">غير متاح في %1$s</string>
+    <string name="coverage_follow_note">ستحصل على المواعيد والنتائج لفرق %1$s. النتائج المباشرة غير متاحة لهذه اللعبة.</string>
+    <string name="coverage_no_live_for_game">لا نتائج مباشرة لـ %1$s: لا يوفّر %2$s بثاً مباشراً</string>
+    <string name="browse_title">الألعاب</string>
+    <string name="app_name">ترانو</string>
+
+    <!-- Now -->
+    <string name="now_title">ترانو</string>
+    <string name="section_live_now">يُبث الآن</string>
+    <string name="section_up_next">التالي</string>
+    <string name="section_today">اليوم</string>
+    <string name="section_results">النتائج</string>
+    <string name="section_standings">الترتيب</string>
+    <string name="section_bracket">شجرة الأدوار</string>
+    <string name="section_fixtures">المباريات</string>
+    <string name="section_lineups">التشكيلات</string>
+    <string name="section_maps">الخرائط</string>
+    <string name="section_head_to_head">المواجهات السابقة</string>
+
+    <!-- Row and match -->
+    <string name="state_live">مباشر</string>
+    <string name="score_pair">%1$s - %2$s</string>
+    <string name="state_time_unknown">—</string>
+    <string name="time_not_reported">لم يُعلن وقت البداية</string>
+    <string name="versus">ضد</string>
+    <string name="versus_pair">%1$s ضد %2$s</string>
+    <string name="badge_demo">تجريبي</string>
+    <string name="watch">شاهد</string>
+    <string name="first_meeting">أول لقاء</string>
+    <string name="no_previous_matches">لا توجد مواجهات سابقة</string>
+    <string name="no_form_recorded">لا يوجد سجل نتائج</string>
+    <string name="no_results_recorded">لا توجد نتائج مسجلة</string>
+    <string name="no_match_scheduled">لا توجد مباراة مجدولة</string>
+
+    <!-- Actions -->
+    <string name="action_refresh">تحديث</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_details">التفاصيل</string>
+    <string name="action_previous_day">اليوم السابق</string>
+    <string name="action_next_day">اليوم التالي</string>
+    <string name="action_follow">متابعة</string>
+    <string name="action_following">تتابعه</string>
+    <string name="action_pick_teams">اختر فرقك</string>
+    <string name="action_see_all_results">كل النتائج</string>
+    <string name="action_search">بحث</string>
+    <string name="search_hint">ابحث عن فريق أو بطولة أو مباراة</string>
+
+    <!-- Freshness. Arabic comma inside the string, never the middle dot. -->
+    <string name="freshness_live">مباشر</string>
+    <string name="freshness_updated">آخر تحديث %1$s</string>
+    <string name="freshness_never">لم يتم التحديث بعد</string>
+    <string name="freshness_reconnecting">جارٍ إعادة الاتصال… المحاولة التالية بعد %1$s</string>
+    <string name="freshness_saved_from">بيانات محفوظة من %1$s</string>
+    <string name="freshness_no_saved_data">لا توجد بيانات محفوظة بعد</string>
+    <string name="freshness_last_good">آخر بيانات سليمة %1$s</string>
+    <string name="freshness_bundled">لقطة مضمّنة، وليست بثاً مباشراً</string>
+    <string name="freshness_stale">آخر تحديث %1$s، والبيانات قديمة</string>
+    <string name="age_now">الآن</string>
+    <string name="age_never">أبداً</string>
+    <string name="countdown_starting_now">تبدأ الآن</string>
+    <string name="section_other_matches">مباريات أخرى</string>
+    <string name="source_observed_teams">فرق ظهرت في المباريات</string>
+    <string name="times_in_zone">التوقيت في %1$s، %2$s</string>
+    <string name="a11y_simulated_value">قيمة تجريبية: %1$s</string>
+    <string name="a11y_not_reported">لم يُذكر</string>
+    <string name="a11y_not_applicable">لا ينطبق</string>
+    <string name="a11y_source_unavailable">المصدر غير متاح</string>
+    <string name="a11y_form_win">فوز</string>
+    <string name="a11y_form_loss">خسارة</string>
+    <string name="a11y_form_draw">تعادل</string>
+    <string name="a11y_form_unknown">لم تُسجل النتيجة</string>
+    <string name="notification_channel_name">تحديثات المباريات والتنبيهات</string>
+    <string name="notification_channel_description">تنبيهات النتائج ونقاط المباراة والبث والفرق المتابعة</string>
+    <string name="h2h_no_history_title">لا مباريات سابقة</string>
+    <string name="h2h_no_history_body">لم يلتقِ الفريقان في البيانات المتاحة.</string>
+    <string name="dash_placeholder">—</string>
+    <string name="duration_seconds">%s ث</string>
+    <string name="duration_minutes">%s د</string>
+    <string name="duration_hours">%s س</string>
+    <string name="duration_minutes_seconds">%1$s د %2$s ث</string>
+    <string name="duration_hours_minutes">%1$s س %2$s د</string>
+    <string name="meta_separator">"، "</string>
+
+    <!-- Widget -->
+    <string name="widget_heading_next">المباراة التالية</string>
+    <string name="widget_heading_result">آخر نتيجة</string>
+    <string name="widget_heading_nothing">لا شيء مجدول</string>
+    <string name="widget_heading_no_teams">لا فرق متابعة</string>
+    <string name="widget_heading_source_failed">تعذر التحقق</string>
+    <string name="widget_heading_app">ترانو</string>
+    <string name="widget_note_no_teams">تابع فريقاً من صفحة فرقي لتظهر مباراته التالية هنا.</string>
+    <string name="widget_note_nothing">لا توجد مباراة قادمة أو منتهية لفرقك ضمن البيانات المتاحة.</string>
+    <string name="widget_note_source_failed">لم تستجب المصادر، فهذا ليس جدولاً فارغاً.</string>
+    <string name="widget_note_loading">جارٍ تحميل المباراة التالية. افتح التطبيق مرة واحدة إذا بقيت هذه الرسالة.</string>
+    <string name="widget_start_not_reported">لم يُذكر وقت البداية</string>
+    <string name="widget_score_not_reported">لم تُذكر النتيجة</string>
+    <string name="widget_winner_not_reported">لم يُذكر الفائز</string>
+    <string name="widget_won">فاز %1$s</string>
+    <string name="widget_today_time">اليوم، %1$s</string>
+    <string name="widget_tomorrow_time">غداً، %1$s</string>
+
+    <!-- Source states -->
+    <string name="source_failed">لم يستجب %1$s</string>
+    <string name="source_failed_sentence">لم نتمكن من التحقق، فهذا ليس يوماً فارغاً.</string>
+    <string name="source_key_rejected_sentence">رفض مصدر البيانات مفتاح التطبيق، فهذا ليس يوماً فارغاً. ربما تم تعطيل المفتاح.</string>
+    <plurals name="sources_unavailable">
+        <item quantity="zero">لا مصادر غير متاحة</item>
+        <item quantity="one">مصدر واحد غير متاح</item>
+        <item quantity="two">مصدران غير متاحين</item>
+        <item quantity="few">%s مصادر غير متاحة</item>
+        <item quantity="many">%s مصدراً غير متاح</item>
+        <item quantity="other">%s مصدر غير متاح</item>
+    </plurals>
+    <plurals name="across_meetings">
+        <item quantity="zero">لا مباريات سابقة</item>
+        <item quantity="one">خلال مباراة واحدة</item>
+        <item quantity="two">خلال مباراتين</item>
+        <item quantity="few">خلال %s مباريات</item>
+        <item quantity="many">خلال %s مباراة</item>
+        <item quantity="other">خلال %s مباراة</item>
+    </plurals>
+    <plurals name="count_live">
+        <item quantity="zero">لا مباريات مباشرة</item>
+        <item quantity="one">مباراة مباشرة واحدة</item>
+        <item quantity="two">مباراتان مباشرتان</item>
+        <item quantity="few">%s مباريات مباشرة</item>
+        <item quantity="many">%s مباراة مباشرة</item>
+        <item quantity="other">%s مباراة مباشرة</item>
+    </plurals>
+
+    <string name="empty_no_further_today">لا مباريات أخرى مجدولة اليوم</string>
+    <string name="empty_next_match_in">المباراة التالية بعد %1$s</string>
+    <string name="empty_nothing_today">لا مباريات اليوم</string>
+    <string name="empty_nothing_today_body">تظهر مباريات الغد هنا بمجرد أن ينشرها مصدر.</string>
+    <string name="search_content_description">ابحث عن فريق أو بطولة أو مباراة</string>
+
+    <!-- States that happen -->
+    <string name="empty_nothing_followed">لا تتابع أحداً بعد</string>
+    <string name="empty_nothing_followed_body">تابع فريقاً وستظهر مباراته القادمة هنا وفي شاشة الآن.</string>
+    <string name="empty_nothing_live">لا شيء مباشر الآن</string>
+    <string name="empty_next_start">التالي: %1$s بعد %2$s</string>
+    <string name="empty_no_team_list">لا توجد قائمة فرق من هذا المصدر</string>
+    <string name="empty_showing_of_reported">يُعرض %1$s من %2$s</string>
+    <string name="empty_no_fixtures">لم تُنشر المباريات بعد</string>
+
+    <plurals name="count_matches">
+        <item quantity="zero">لا مباريات</item>
+        <item quantity="one">مباراة واحدة</item>
+        <item quantity="two">مباراتان</item>
+        <item quantity="few">%s مباريات</item>
+        <item quantity="many">%s مباراة</item>
+        <item quantity="other">%s مباراة</item>
+    </plurals>
+    <plurals name="count_teams">
+        <item quantity="zero">لا فرق</item>
+        <item quantity="one">فريق واحد</item>
+        <item quantity="two">فريقان</item>
+        <item quantity="few">%s فرق</item>
+        <item quantity="many">%s فريقاً</item>
+        <item quantity="other">%s فريق</item>
+    </plurals>
+    <plurals name="count_competitions">
+        <item quantity="zero">لا بطولات</item>
+        <item quantity="one">بطولة واحدة</item>
+        <item quantity="two">بطولتان</item>
+        <item quantity="few">%s بطولات</item>
+        <item quantity="many">%s بطولة</item>
+        <item quantity="other">%s بطولة</item>
+    </plurals>
+    <plurals name="age_seconds">
+        <item quantity="zero">الآن</item>
+        <item quantity="one">قبل ثانية</item>
+        <item quantity="two">قبل ثانيتين</item>
+        <item quantity="few">قبل %s ثوانٍ</item>
+        <item quantity="many">قبل %s ثانية</item>
+        <item quantity="other">قبل %s ثانية</item>
+    </plurals>
+    <plurals name="age_minutes">
+        <item quantity="zero">الآن</item>
+        <item quantity="one">قبل دقيقة</item>
+        <item quantity="two">قبل دقيقتين</item>
+        <item quantity="few">قبل %s دقائق</item>
+        <item quantity="many">قبل %s دقيقة</item>
+        <item quantity="other">قبل %s دقيقة</item>
+    </plurals>
+    <plurals name="age_hours">
+        <item quantity="zero">الآن</item>
+        <item quantity="one">قبل ساعة</item>
+        <item quantity="two">قبل ساعتين</item>
+        <item quantity="few">قبل %s ساعات</item>
+        <item quantity="many">قبل %s ساعة</item>
+        <item quantity="other">قبل %s ساعة</item>
+    </plurals>
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_key_section">Riot Open Access</string>
+    <string name="settings_key_explanation">تأتي مباريات League of Legends ونتائجها من Leaguepedia ولا تحتاج أي مفتاح. ومفتاح Riot Open Access يضيف النتائج المباشرة لـ League of Legends، وهو المصدر الوحيد لـ VALORANT. الصقه هنا مرة واحدة. يُحفظ مشفَّراً على هذا الهاتف، ولا يُرسل إلى أي جهة غير Riot، ولا يُعرض مرة أخرى بعد الحفظ.</string>
+    <string name="settings_key_field_label">مفتاح الوصول</string>
+    <string name="settings_key_field_hint">الصق المفتاح من openaccess.riotgames.com</string>
+    <string name="settings_key_save">حفظ المفتاح</string>
+    <string name="settings_key_saved">تم حفظ المفتاح على هذا الهاتف</string>
+    <string name="settings_key_present">يوجد مفتاح محفوظ على هذا الهاتف، أُضيف في %1$s.</string>
+    <string name="settings_key_absent">لا يوجد مفتاح بعد. تبقى VALORANT فارغة حتى تضيف واحداً، أما مباريات League of Legends ونتائجها فتظهر بدونه.</string>
+    <string name="settings_key_remove">إزالة المفتاح</string>
+    <string name="settings_key_where">تُصدر المفاتيح من openaccess.riotgames.com</string>
+    <string name="settings_key_empty_warning">الحقل فارغ، لذا لم يُحفظ شيء.</string>
+    <string name="settings_key_never_shown">لا يمكن عرض المفتاح المحفوظ مرة أخرى. حفظ مفتاح جديد يستبدله.</string>
+    <string name="now_needs_key">مفتاح Riot غير مضبوط. لا يوجد ما يُعرض لـ VALORANT بعد، ولا نتائج مباشرة لـ League of Legends، أما مبارياتها ونتائجها فتأتي من Leaguepedia ولا تحتاج مفتاحاً.</string>
+    <string name="now_needs_key_action">إضافة مفتاح</string>
+    <string name="follow_title">المتابعة</string>
+    <string name="follow_search_hint">ابحث عن فريق</string>
+    <string name="follow_games_label">اللعبة</string>
+    <string name="follow_your_teams">فرقك</string>
+    <string name="follow_no_teams_yet">لا توجد فرق متابَعة بعد. ابحث في الأسفل واختر الفرق التي تريد رؤيتها أولاً.</string>
+    <string name="follow_searching">جارٍ البحث…</string>
+    <string name="follow_no_team_list">لا توجد قائمة فرق لـ %1$s في هذا التطبيق. تظهر الفرق هنا عندما تلعب مباراة.</string>
+    <string name="follow_unavailable">تعذّر الحصول على قائمة الفرق من %1$s: %2$s</string>
+    <string name="follow_observed_note">هذه فرق رآها التطبيق في المباريات، وليست قائمة كاملة.</string>
+    <string name="follow_stale_note">هذه القائمة من ذاكرة مؤقتة، آخر تحديث %1$s.</string>
+    <string name="follow_failed_sources">لم يُجب: %1$s</string>
+    <string name="follow_action_follow">متابعة</string>
+    <string name="follow_action_following">متابَع</string>
+    <string name="follow_no_results">لا يوجد فريق يطابق هذا البحث في %1$s.</string>
+    <string name="follow_warning_title">لا نتائج مباشرة في %1$s</string>
+    <string name="follow_warning_confirm">متابعة على أي حال</string>
+    <string name="follow_warning_cancel">إلغاء</string>
+    <string name="follow_quiet_none">لا مباراة قادمة الآن. آخر تحقق %1$s.</string>
+    <string name="follow_next_match">المباراة القادمة %1$s</string>
+    <string name="follow_unfollow">إلغاء المتابعة</string>
+    <string name="nav_now">الآن</string>
+    <string name="nav_games">الألعاب</string>
+    <string name="nav_following">المتابعة</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="freshness_live_note">مباشر · %1$s</string>
+    <string name="freshness_live_updated">مباشر · محدَّث %1$s</string>
+    <string name="freshness_showing_saved">تُعرض بيانات محفوظة من %1$s</string>
+    <string name="freshness_reconnecting_in">جارٍ إعادة الاتصال… المحاولة التالية بعد %1$s ث</string>
+    <string name="live_badge">مباشر</string>
+    <string name="action_watch">مشاهدة</string>
+    <string name="zone_city_cairo">القاهرة</string>
+    <string name="score_line">%1$s – %2$s</string>
+    <string name="freshness_needs_key">%1$s يحتاج مفتاح وصول</string>
+    <string name="first_run_line">تابع الفرق التي تهمك، وتمتلئ هذه الشاشة بمبارياتها.</string>
+    <string name="first_run_action">اختر الفرق</string>
+    <string name="follow_games_today">ما يعمل اليوم</string>
+    <string name="availability_live">%1$s · نتائج مباشرة</string>
+    <string name="availability_no_live">%1$s · مواعيد ونتائج، بلا نتائج مباشرة</string>
+    <string name="availability_needs_key">%1$s · يحتاج مفتاح وصول</string>
+    <string name="help_title">مساعدة</string>
+    <string name="help_intro">ما يعرضه هذا التطبيق، وما لا يستطيعه.</string>
+    <string name="help_games_title">الألعاب التي تعمل اليوم</string>
+    <string name="help_follow_title">متابعة الفرق</string>
+    <string name="help_follow_body">افتح المتابعة، وابحث عن فريق واضغط متابعة. تظهر الفرق المتابَعة في «القادم» على شاشة الآن. والفريق الذي لا مباراة له يوضّح متى تحقق التطبيق آخر مرة، حتى لا تبدو الخانة الفارغة عطلاً.</string>
+    <string name="help_freshness_title">السطر تحت العنوان</string>
+    <string name="help_freshness_body">يقول كم مضى على الأرقام المعروضة. «مباشر» تعني أن المصدر حدّثها قبل ثوانٍ. وذكر المدة يعني أن البيانات أقدم لكنها معروضة. والمصدر الذي يحتاج مفتاحاً يُذكر كذلك، ولا يُذكر أبداً كأنه فشل.</string>
+    <string name="help_monogram_title">فرق بلا شعار</string>
+    <string name="help_monogram_body">الفريق الذي لا ينشر مصدره شعاراً يظهر رمزه في مربع صغير. هذه حالة مكتملة لا عنصر ناقص: معظم المصادر لا توفّر شعارات لمعظم الفرق.</string>
+    <string name="help_no_live_title">لماذا لا توجد نتائج مباشرة لبعض الألعاب</string>
+    <string name="help_no_live_body">النتائج المباشرة تحتاج مصدراً يبلّغ بالنتيجة أثناء المباراة. وهذا ما تستطيعه كل لعبة، من نفس بيانات التغطية التي تعرضها صفحات الألعاب.</string>
+    <string name="help_coverage_link">عرض جدول التغطية كاملاً</string>
+    <string name="help_action">مساعدة</string>
+    <plurals name="live_count">
+        <item quantity="zero">لا مباريات مباشرة</item>
+        <item quantity="one">مباراة مباشرة واحدة</item>
+        <item quantity="two">مباراتان مباشرتان</item>
+        <item quantity="few">%1$d مباريات مباشرة</item>
+        <item quantity="many">%1$d مباراة مباشرة</item>
+        <item quantity="other">%1$d مباراة مباشرة</item>
+    </plurals>
+    <string name="nav_news">الأخبار</string>
+    <string name="news_title">الأخبار</string>
+    <string name="news_empty">لا مقالات الآن. المصدران موصولان ولا يوجد فيهما ما يُعرض.</string>
+    <string name="news_latest">الأحدث</string>
+    <string name="news_none_for_game">لا أخبار لهذه اللعبة بعد</string>
+    <string name="hero_no_stream">لا يوجد بث مدرج لهذه المباراة</string>
+    <string name="news_failed">لم يُجب مصدر أخبار: %1$s</string>
+    <string name="news_time_not_reported">الوقت غير مذكور</string>
+    <string name="news_subtitle">مختلط من كل الألعاب</string>
+    <string name="news_see_all">عرض الكل</string>
+    <string name="credits_news_sources">مصادر الأخبار</string>
+    <string name="credits_images">صور</string>
+    <string name="credits_text_only">نص فقط</string>
+    <string name="credits_news_note">العناوين تفتح عند المصدر. الصور تظهر فقط حيث تسمح شروط المصدر.</string>
+</resources>
